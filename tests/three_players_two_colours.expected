@@ -1,0 +1,42 @@
+== deal ==
+active player = 1
+players number = 3
+explosion threshold = 10
+1 player hand cards: 4 green 7 red 2 blue
+1 player deck cards:
+2 player hand cards: 4 green 2 red 5 red
+2 player deck cards:
+3 player hand cards: 5 blue 7 blue
+3 player deck cards:
+1 pile cards:
+2 pile cards:
+== moves ==
+player 1 plays 4 green on pile 1
+player 2 plays 4 green on pile 1
+player 3 plays 5 blue on pile 1
+pile 1 explodes with 13: player 3 takes 3 cards
+player 1 plays 7 red on pile 1
+player 2 plays 2 red on pile 1
+player 3 plays 7 blue on pile 2
+player 1 plays 2 blue on pile 2
+player 2 plays 5 red on pile 1
+pile 1 explodes with 14: player 2 takes 3 cards
+== end of round ==
+active player = 3
+players number = 3
+explosion threshold = 10
+1 player hand cards:
+1 player deck cards:
+2 player hand cards:
+2 player deck cards: 7 red 2 red 5 red
+3 player hand cards:
+3 player deck cards: 4 green 4 green 5 blue
+1 pile cards:
+2 pile cards: 7 blue 2 blue
+== results ==
+player 3 is immune to blue
+player 2 is immune to red
+player 1 score = 0
+player 2 score = 0
+player 3 score = 4
+lowest score: player 1 player 2

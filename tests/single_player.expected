@@ -1,0 +1,41 @@
+== deal ==
+active player = 1
+players number = 1
+explosion threshold = 12
+1 player hand cards: 5 green 4 blue 9 red 4 violet 6 red 1 red 1 violet 6 blue 6 violet 9 violet 1 blue 9 blue 4 red
+1 player deck cards:
+1 pile cards:
+2 pile cards:
+3 pile cards:
+== moves ==
+player 1 plays 5 green on pile 1
+player 1 plays 4 blue on pile 1
+player 1 plays 9 red on pile 2
+player 1 plays 4 violet on pile 3
+player 1 plays 6 red on pile 2
+pile 2 explodes with 15: player 1 takes 2 cards
+player 1 plays 1 red on pile 2
+player 1 plays 1 violet on pile 3
+player 1 plays 6 blue on pile 1
+pile 1 explodes with 15: player 1 takes 3 cards
+player 1 plays 6 violet on pile 3
+player 1 plays 9 violet on pile 3
+pile 3 explodes with 20: player 1 takes 4 cards
+player 1 plays 1 blue on pile 1
+player 1 plays 9 blue on pile 1
+player 1 plays 4 red on pile 2
+== end of round ==
+active player = 1
+players number = 1
+explosion threshold = 12
+1 player hand cards:
+1 player deck cards: 9 red 6 red 5 green 4 blue 6 blue 4 violet 1 violet 6 violet 9 violet
+1 pile cards: 1 blue 9 blue
+2 pile cards: 1 red 4 red
+3 pile cards:
+== results ==
+player 1 is immune to blue
+player 1 is immune to red
+player 1 is immune to violet
+player 1 score = 2
+lowest score: player 1

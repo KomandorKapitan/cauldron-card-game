@@ -1,0 +1,119 @@
+== deal ==
+active player = 1
+players number = 5
+explosion threshold = 13
+1 player hand cards: 7 red 2 red 1 black 8 blue 6 blue 5 yellow 3 yellow 2 yellow 8 red 8 violet 4 yellow
+1 player deck cards:
+2 player hand cards: 3 green 3 black 3 green 4 black 6 red 5 white 1 blue 5 red 5 blue 7 black 2 black
+2 player deck cards:
+3 player hand cards: 3 white 8 black 4 red 3 violet 3 green 3 green 3 blue 2 blue 2 violet 8 white 8 yellow
+3 player deck cards:
+4 player hand cards: 4 violet 3 green 7 blue 2 white 1 white 6 white 7 yellow 7 white 5 black 6 black 1 red
+4 player deck cards:
+5 player hand cards: 6 violet 3 red 6 yellow 7 violet 1 yellow 4 white 1 violet 5 violet 4 blue 3 green
+5 player deck cards:
+1 pile cards:
+2 pile cards:
+3 pile cards:
+4 pile cards:
+5 pile cards:
+6 pile cards:
+== moves ==
+player 1 plays 7 red on pile 1
+player 2 plays 3 green on pile 1
+player 3 plays 3 white on pile 2
+player 4 plays 4 violet on pile 3
+player 5 plays 6 violet on pile 3
+player 1 plays 2 red on pile 1
+player 2 plays 3 black on pile 4
+player 3 plays 8 black on pile 4
+player 4 plays 3 green on pile 1
+pile 1 explodes with 15: player 4 takes 4 cards
+player 5 plays 3 red on pile 1
+player 1 plays 1 black on pile 4
+player 2 plays 3 green on pile 1
+player 3 plays 4 red on pile 1
+player 4 plays 7 blue on pile 5
+player 5 plays 6 yellow on pile 6
+player 1 plays 8 blue on pile 5
+pile 5 explodes with 15: player 1 takes 2 cards
+player 2 plays 4 black on pile 4
+pile 4 explodes with 16: player 2 takes 4 cards
+player 3 plays 3 violet on pile 3
+player 4 plays 2 white on pile 2
+player 5 plays 7 violet on pile 3
+pile 3 explodes with 20: player 5 takes 4 cards
+player 1 plays 6 blue on pile 3
+player 2 plays 6 red on pile 1
+pile 1 explodes with 16: player 2 takes 4 cards
+player 3 plays 3 green on pile 1
+player 4 plays 1 white on pile 2
+player 5 plays 1 yellow on pile 6
+player 1 plays 5 yellow on pile 6
+player 2 plays 5 white on pile 2
+player 3 plays 3 green on pile 1
+player 4 plays 6 white on pile 2
+pile 2 explodes with 17: player 4 takes 5 cards
+player 5 plays 4 white on pile 1
+player 1 plays 3 yellow on pile 6
+pile 6 explodes with 15: player 1 takes 4 cards
+player 2 plays 1 blue on pile 3
+player 3 plays 3 blue on pile 3
+player 4 plays 7 yellow on pile 2
+player 5 plays 1 violet on pile 4
+player 1 plays 2 yellow on pile 2
+player 2 plays 5 red on pile 5
+player 3 plays 2 blue on pile 3
+player 4 plays 7 white on pile 1
+pile 1 explodes with 17: player 4 takes 4 cards
+player 5 plays 5 violet on pile 4
+player 1 plays 8 red on pile 5
+player 2 plays 5 blue on pile 3
+pile 3 explodes with 17: player 2 takes 5 cards
+player 3 plays 2 violet on pile 4
+player 4 plays 5 black on pile 1
+player 5 plays 4 blue on pile 3
+player 1 plays 8 violet on pile 4
+pile 4 explodes with 16: player 1 takes 4 cards
+player 2 plays 7 black on pile 1
+player 3 plays 8 white on pile 4
+player 4 plays 6 black on pile 1
+pile 1 explodes with 18: player 4 takes 3 cards
+player 5 plays 3 green on pile 1
+player 1 plays 4 yellow on pile 2
+player 2 plays 2 black on pile 1
+player 3 plays 8 yellow on pile 2
+pile 2 explodes with 21: player 3 takes 4 cards
+player 4 plays 1 red on pile 5
+pile 5 explodes with 14: player 4 takes 3 cards
+== end of round ==
+active player = 5
+players number = 5
+explosion threshold = 13
+1 player hand cards:
+1 player deck cards: 7 blue 8 blue 6 yellow 1 yellow 5 yellow 3 yellow 1 violet 5 violet 2 violet 8 violet
+2 player hand cards:
+2 player deck cards: 3 black 8 black 1 black 4 black 3 red 3 green 4 red 6 red 6 blue 1 blue 3 blue 2 blue 5 blue
+3 player hand cards:
+3 player deck cards: 7 yellow 2 yellow 4 yellow 8 yellow
+4 player hand cards:
+4 player deck cards: 7 red 3 green 2 red 3 green 3 white 2 white 1 white 5 white 6 white 3 green 3 green 4 white 7 white 5 black 7 black 6 black 5 red 8 red 1 red
+5 player hand cards:
+5 player deck cards: 4 violet 6 violet 3 violet 7 violet
+1 pile cards: 3 green 2 black
+2 pile cards:
+3 pile cards: 4 blue
+4 pile cards: 8 white
+5 pile cards:
+6 pile cards:
+== results ==
+player 2 is immune to blue
+player 4 is immune to red
+player 4 is immune to white
+player 2 is immune to black
+player 1 score = 10
+player 2 score = 5
+player 3 score = 4
+player 4 score = 11
+player 5 score = 4
+lowest score: player 3 player 5

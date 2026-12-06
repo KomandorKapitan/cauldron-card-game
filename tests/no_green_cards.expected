@@ -1,0 +1,67 @@
+== deal ==
+active player = 1
+players number = 4
+explosion threshold = 15
+1 player hand cards: 5 violet 8 blue 9 violet 5 blue 5 yellow
+1 player deck cards:
+2 player hand cards: 9 blue 8 violet 2 yellow 2 violet 2 red
+2 player deck cards:
+3 player hand cards: 2 blue 5 red 3 yellow 8 red 9 red
+3 player deck cards:
+4 player hand cards: 3 violet 3 red 9 yellow 8 yellow 3 blue
+4 player deck cards:
+1 pile cards:
+2 pile cards:
+3 pile cards:
+4 pile cards:
+== moves ==
+player 1 plays 5 violet on pile 1
+player 2 plays 9 blue on pile 2
+player 3 plays 2 blue on pile 2
+player 4 plays 3 violet on pile 1
+player 1 plays 8 blue on pile 2
+pile 2 explodes with 19: player 1 takes 3 cards
+player 2 plays 8 violet on pile 1
+pile 1 explodes with 16: player 2 takes 3 cards
+player 3 plays 5 red on pile 1
+player 4 plays 3 red on pile 1
+player 1 plays 9 violet on pile 2
+player 2 plays 2 yellow on pile 3
+player 3 plays 3 yellow on pile 3
+player 4 plays 9 yellow on pile 3
+player 1 plays 5 blue on pile 4
+player 2 plays 2 violet on pile 2
+player 3 plays 8 red on pile 1
+pile 1 explodes with 16: player 3 takes 3 cards
+player 4 plays 8 yellow on pile 3
+pile 3 explodes with 22: player 4 takes 4 cards
+player 1 plays 5 yellow on pile 1
+player 2 plays 2 red on pile 3
+player 3 plays 9 red on pile 3
+player 4 plays 3 blue on pile 4
+== end of round ==
+active player = 1
+players number = 4
+explosion threshold = 15
+1 player hand cards:
+1 player deck cards: 9 blue 2 blue 8 blue
+2 player hand cards:
+2 player deck cards: 5 violet 3 violet 8 violet
+3 player hand cards:
+3 player deck cards: 5 red 3 red 8 red
+4 player hand cards:
+4 player deck cards: 2 yellow 3 yellow 9 yellow 8 yellow
+1 pile cards: 5 yellow
+2 pile cards: 9 violet 2 violet
+3 pile cards: 2 red 9 red
+4 pile cards: 5 blue 3 blue
+== results ==
+player 1 is immune to blue
+player 3 is immune to red
+player 2 is immune to violet
+player 4 is immune to yellow
+player 1 score = 0
+player 2 score = 0
+player 3 score = 0
+player 4 score = 0
+lowest score: player 1 player 2 player 3 player 4
